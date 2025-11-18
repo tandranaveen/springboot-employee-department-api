@@ -54,6 +54,8 @@ It provides CRUD operations, sorting, filtering, patch updates, and relational m
 | GET | `/employees?sortBy=name:asc,salary:desc` | Multi-sort |
 
 ---
+📌 The database SQL script is available in: database-tables.sql
+
 
 ## 🗄 Oracle Database Configuration
 
